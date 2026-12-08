@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Too Early Alarm</string>
+    <string name="tagline">Wake up one person, without disturbing the other</string>
+    <string name="default_boy">Boy</string>
+    <string name="default_girl">Girl</string>
+    <string name="p0_ok">✅ P0 ready — scaffold works</string>
+
+    <string name="mode_vib">Vibration only</string>
+    <string name="mode_vib_d">Phone buzzes on his side of the pillow</string>
+    <string name="mode_whisper">Whisper alarm</string>
+    <string name="mode_whisper_d">Very soft tune, slowly rising</string>
+    <string name="mode_silent">Silent wave</string>
+    <string name="mode_silent_d">No sound, gentle vibration only</string>
+    <string name="mode_ear">Earphone mode</string>
+    <string name="mode_ear_d">Sound only in earphones</string>
+
+    <string name="start_mission">Start Mission</string>
+    <string name="emergency">Emergency</string>
+    <string name="good_morning">Good morning!</string>
+
+    <string name="t_glass">Glass</string>
+    <string name="h_glass">Find a glass or cup and show it to the camera</string>
+    <string name="t_brush">Brush</string>
+    <string name="h_brush">Find a toothbrush and show it to the camera</string>
+
+    <string name="notif_channel">Alarm</string>
+    <string name="ringing_text">%1$s, wake up — quietly! 🤫</string>
+    <string name="wakes_chip">Wakes: %1$s</string>
+    <string name="alarm_tune">🎵 Alarm tune</string>
+    <string name="type_hint">Type this line exactly</string>
+    <string name="type_done">Done ✔</string>
+    <string name="emergency_cancel">Cancel</string>
+    <string name="happy_line">%1$s is sleeping peacefully… Zzz 💤\nNo fight today! ❤️</string>
+    <string name="happy_close">OK</string>
+    <string name="dev_title">Test panel (home screen arrives in P5)</string>
+    <string name="dev_perm">Allow notifications</string>
+    <string name="dev_fs">Fix full-screen permission</string>
+    <string name="dev_test">Test alarm in 10 seconds</string>
+    <string name="dev_set1">Set a real alarm 1 minute from now</string>
+    <string name="dev_done">Scheduled — lock the phone and wait</string>
+</resources>

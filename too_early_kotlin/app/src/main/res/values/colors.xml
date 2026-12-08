@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night_top">#FF0B1330</color>
+    <color name="night_bottom">#FF1B2A5C</color>
+    <color name="accent">#FFFFC857</color>
+    <color name="danger">#FFE5383B</color>
+    <color name="ic_bg">#FF0B1330</color>
+</resources>

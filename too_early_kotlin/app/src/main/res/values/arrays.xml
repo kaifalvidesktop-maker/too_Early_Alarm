@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="phrases" translatable="false">
+        <item>You got this</item>
+        <item>Rise and shine</item>
+        <item>Good morning</item>
+        <item>Stay awake now</item>
+        <item>Wake up legend</item>
+    </string-array>
+</resources>

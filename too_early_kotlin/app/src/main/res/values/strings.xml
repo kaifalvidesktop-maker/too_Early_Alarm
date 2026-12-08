@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Too Early Alarm</string>
+    <string name="tagline">একজনকে জাগাও, অন্যজনকে নয়</string>
+    <string name="default_boy">ছেলে</string>
+    <string name="default_girl">মেয়ে</string>
+    <string name="p0_ok">✅ P0 প্রস্তুত — স্ক্যাফোল্ড ঠিক আছে</string>
+
+    <string name="mode_vib">শুধু কম্পন</string>
+    <string name="mode_vib_d">ফোন তার দিকের বালিশে কাঁপবে</string>
+    <string name="mode_whisper">ফিসফিস অ্যালার্ম</string>
+    <string name="mode_whisper_d">খুব আস্তে নরম সুর, ধীরে বাড়বে</string>
+    <string name="mode_silent">নীরব ঢেউ</string>
+    <string name="mode_silent_d">শব্দ নেই, শুধু আলতো কম্পন</string>
+    <string name="mode_ear">ইয়ারফোন মোড</string>
+    <string name="mode_ear_d">শব্দ শুধু ইয়ারফোনে</string>
+
+    <string name="start_mission">মিশন শুরু করো</string>
+    <string name="emergency">জরুরি</string>
+    <string name="good_morning">সুপ্রভাত!</string>
+
+    <string name="t_glass">গ্লাস</string>
+    <string name="h_glass">একটা গ্লাস বা কাপ খুঁজে ক্যামেরায় দেখাও</string>
+    <string name="t_brush">ব্রাশ</string>
+    <string name="h_brush">টুথব্রাশ খুঁজে ক্যামেরায় দেখাও</string>
+
+    <string name="notif_channel">অ্যালার্ম</string>
+    <string name="ringing_text">%1$s, ওঠো — চুপিচুপি! 🤫</string>
+    <string name="wakes_chip">জাগবে: %1$s</string>
+    <string name="alarm_tune">🎵 অ্যালার্ম সুর</string>
+    <string name="type_hint">নিচের লাইনটা হুবহু লেখো</string>
+    <string name="type_done">হয়েছে ✔</string>
+    <string name="emergency_cancel">বাতিল</string>
+    <string name="happy_line">%1$s শান্তিতে ঘুমাচ্ছে… Zzz 💤\nকোনো ঝগড়া নেই! ❤️</string>
+    <string name="happy_close">ঠিক আছে</string>
+    <string name="dev_title">টেস্ট প্যানেল (P5-এ হোম স্ক্রিন আসবে)</string>
+    <string name="dev_perm">নোটিফিকেশন অনুমতি দাও</string>
+    <string name="dev_fs">ফুল-স্ক্রিন অনুমতি ঠিক করো</string>
+    <string name="dev_test">১০ সেকেন্ড পরে টেস্ট অ্যালার্ম</string>
+    <string name="dev_set1">১ মিনিট পরের আসল অ্যালার্ম সেট করো</string>
+    <string name="dev_done">শিডিউল হয়েছে — ফোন লক করে অপেক্ষা করো</string>
+</resources>
