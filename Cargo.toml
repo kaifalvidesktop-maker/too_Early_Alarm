@@ -1,0 +1,11 @@
+[package]
+name = "too_early_alarm"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+egui_extras = { version = "0.29", features = ["all_loaders"] }
+image = { version = "0.25", features = ["jpeg", "png", "gif"] }
+rodio = "0.19"
+chrono = "0.4"

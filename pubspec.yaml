@@ -1,0 +1,15 @@
+name: too_early_alarm
+description: Wake one person, without disturbing the other.
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  vibration: ^1.8.4
+  audioplayers: ^6.0.0
+  wakelock_plus: ^1.2.5
+flutter:
+  uses-material-design: true
