@@ -7,17 +7,19 @@ import androidx.compose.ui.res.stringArrayResource
 import com.tooearly.alarm.R
 import com.tooearly.alarm.alarm.RingState
 import com.tooearly.alarm.data.MissionType
+import com.tooearly.alarm.mission.scan.ScanMissionScreen
 import com.tooearly.alarm.mission.typing.TypeMissionScreen
+import com.tooearly.alarm.mission.voice.VoiceMissionScreen
 
 @Composable
 fun MissionHost(state: RingState.Mission, onPassed: () -> Unit, onEmergency: () -> Unit) {
     val phrases = stringArrayResource(R.array.phrases)
+    val words = stringArrayResource(R.array.voice_words).toList()
     key(state.index) {
-        val phrase = remember { phrases.random() }
         when (state.queue[state.index]) {
-            // P6: SCAN → ScanMissionScreen, VOICE → VoiceMissionScreen
-            MissionType.TYPE, MissionType.SCAN, MissionType.VOICE ->
-                TypeMissionScreen(phrase, onPassed, onEmergency)
+            MissionType.TYPE -> TypeMissionScreen(remember { phrases.random() }, onPassed, onEmergency)
+            MissionType.SCAN -> ScanMissionScreen(remember { ScanTarget.entries.random() }, 30, onPassed, onEmergency)
+            MissionType.VOICE -> VoiceMissionScreen(words, onPassed, onEmergency)
         }
     }
 }

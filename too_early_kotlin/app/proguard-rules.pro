@@ -2,3 +2,6 @@
 -keep,includedescriptorclasses class com.tooearly.alarm.**$$serializer { *; }
 -keepclassmembers class com.tooearly.alarm.** { *** Companion; }
 -keepclasseswithmembers class com.tooearly.alarm.** { kotlinx.serialization.KSerializer serializer(...); }
+-keep class com.google.mediapipe.** { *; }
+-dontwarn com.google.mediapipe.**
+-dontwarn com.google.protobuf.**

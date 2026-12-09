@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="day_short">
+        <item>সোম</item><item>মঙ্গল</item><item>বুধ</item><item>বৃহ</item><item>শুক্র</item><item>শনি</item><item>রবি</item>
+    </string-array>
+</resources>

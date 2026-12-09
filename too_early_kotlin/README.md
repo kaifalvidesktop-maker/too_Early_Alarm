@@ -393,9 +393,9 @@ Shown on first launch (flag in `SettingsStore.storySeen`) and from Home "📖 �
 | [x] | P2 Alarm core (PATCH5) | `AlarmScheduler`, `AlarmReceiver`, `BootReceiver`, `AlarmService`, `AlarmController`, `SoundPlayer`, `VibrationEngine`, `NotificationFactory` | 8 |
 | [x] | P3 Theme & common UI (PATCH5) | `Color/Theme/Type`, `NightBackground`, `CatGif`, `PermissionGate`, `Permissions` | 6 |
 | [x] | P4 Ring flow (PATCH5) | `RingActivity`, `RingScreen`, `EmergencyButton`, `HappyEndingScreen`, `MissionHost`, `MissionPicker`, `Mission`/`MissionTargets` | 7 |
-| [ ] | P5 Home & story | `NavGraph`, `HomeScreen`, `HomeViewModel`, `AlarmEditSheet`, `ModePicker`, `StoryScreen` | 6 |
-| [ ] | P6 Missions | Type → Scan (`CameraPreview`, `ObjectScanner`, `ScanMissionScreen`) → Voice (`BeatEngine`, `VoiceMissionScreen`) | 6 |
-| [ ] | P7 Polish | Earphone-only mode, custom sound picker, escalation setting, proguard, unit tests, README update | ~5 |
+| [x] | P5 Home & story (PATCH6) | `NavGraph`, `HomeScreen`, `HomeViewModel`, `AlarmEditSheet`, `ModePicker`, `StoryScreen` | 6 |
+| [x] | P6 Missions (PATCH6) | Type → Scan (`CameraPreview`, `ObjectScanner`, `ScanMissionScreen`) → Voice (`BeatEngine`, `VoiceMissionScreen`) | 6 |
+| [x] | P7 Polish (PATCH7) | Earphone-only mode, custom sound picker, escalation setting, proguard, unit tests, README update | ~5 |
 
 Approx total: **~44 files, ~3,500 lines** (≈ 35 Kotlin files).
 Order matters: P0→P1→P2 must work end-to-end (alarm rings on lock screen with vibration/whisper, a simple "Dismiss" button) BEFORE building missions.
@@ -421,8 +421,8 @@ Order matters: P0→P1→P2 must work end-to-end (alarm rings on lock screen wit
 ## How to test
 - ...
 ```
-Existing patches: PATCH1 (Flutter prototype, superseded), PATCH2 (Rust prototype, superseded), PATCH3 (README), PATCH4 (P0 scaffold), PATCH5 (P1–P4).
-Next agent writes **PATCH6**.
+Existing patches: PATCH1 (Flutter prototype, superseded), PATCH2 (Rust prototype, superseded), PATCH3 (README), PATCH4 (P0 scaffold), PATCH5 (P1–P4), PATCH6 (P5–P6), PATCH7 (P7).
+Next agent writes **PATCH8**.
 
 ---
 
@@ -465,3 +465,23 @@ Next agent writes **PATCH6**.
 - `MissionPicker.implemented` lists the mission types that exist; P6 must add `SCAN`, `VOICE` there and branch in `MissionHost`.
 - `MainActivity` currently shows a temporary **DevScreen** (test buttons). P5 replaces it with `NavGraph`/`HomeScreen`.
 - `MissionTargets.kt` / `EMERGENCY_WAIT_SECONDS` live in `mission/`.
+
+## 19. Contract amendments (PATCH6)
+
+- `MissionPicker.buildQueue` now checks runtime availability: SCAN needs CAMERA permission + `assets/efficientdet_lite0.tflite`; VOICE needs RECORD_AUDIO + `SpeechRecognizer.isRecognitionAvailable`. TYPE is the fallback.
+- `ObjectScanner.wanted` is a `var` (target rotates every 30 s without recreating the detector).
+- Scan box overlay is approximate (PreviewView FILL_CENTER vs. normalised bitmap rect).
+- `util/Fuzzy.kt` holds `levenshtein` and `speechMatches` (unit-test in P7).
+- Manifest has `<queries>` for `android.speech.RecognitionService`.
+- Home: id `0` = new alarm; `HomeViewModel.save()` assigns id and schedules.
+- Remaining (P7): custom sound picker (SAF), settings/battery-optimisation hint, unit tests, release proguard check.
+
+## 20. Contract amendments (PATCH7) — plan 100% complete
+
+- `HomeScreen(vm, onOpenStory, onOpenSettings)`; new route `settings` → `SettingsScreen(onBack)`.
+- `AlarmEditSheet` now edits `soundUri` via SAF `OpenDocument("audio/*")` with persistable read permission.
+- New utils: `Battery` (ignore-battery-optimisation intent), `OnResume` composable.
+- Manifest: `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` (user-triggered only from Settings).
+- JVM unit tests in `app/src/test/...` (scheduler, fuzzy match, JSON).
+- `assets/ASSETS.txt` lists user-supplied files.
+- Future ideas (not planned): home-screen widget, snooze-less statistics, per-alarm cat gif.

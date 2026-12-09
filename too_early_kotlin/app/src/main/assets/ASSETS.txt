@@ -1,0 +1,4 @@
+Put your own files here (not bundled for copyright/licence reasons):
+  assets/cat.gif                     - dancing cat meme (optional, falls back to a bouncing cat emoji)
+  assets/efficientdet_lite0.tflite   - MediaPipe EfficientDet-Lite0 (COCO) model, needed for the scan mission
+  res/raw/alarm_music.mp3            - alarm tune (optional, falls back to a soft synthesized bell)

@@ -7,4 +7,8 @@
         <item>Stay awake now</item>
         <item>Wake up legend</item>
     </string-array>
+    <string-array name="voice_words" translatable="false">
+        <item>Wake up</item><item>Hey</item><item>Get ready</item><item>Go go</item>
+        <item>Good morning</item><item>Rise</item><item>Ready</item><item>Shine</item>
+    </string-array>
 </resources>
